@@ -48,7 +48,6 @@ The /var directory is used to store variable data, such as log files and spool d
 - /var/tmp: Contains temporary files that should persist across reboots
 
 ```mermaid
-
 graph TD
     subgraph Filesystem Hierarchy
         Root[/Root Directory (/)] --> bin[/bin]
@@ -83,5 +82,4 @@ graph TD
         var[/var] --> varlog[/var/log]
         var[/var] --> varspool[/var/spool]
         var[/var] --> vartmp[/var/tmp]
-    end
-```
+    end```
