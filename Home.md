@@ -63,10 +63,6 @@ M --> MB[CloudFormation]
 
 - Source control management (e.g., Git, SVN)
 
-- Build tools (e.g., Maven, Gradle)
-
-- Testing tools (e.g., JUnit, TestNG)
-
 - Containerization tools (e.g., Docker, Podman)
 
 - Container orchestration tools (e.g., Kubernetes, Docker Swarm)
