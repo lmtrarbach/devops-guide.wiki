@@ -47,7 +47,8 @@ The /var directory is used to store variable data, such as log files and spool d
 - /var/spool: Contains spool directories for printing and mail services
 - /var/tmp: Contains temporary files that should persist across reboots
 
-mermaid```
+```mermaid
+
 graph TD
     subgraph Filesystem Hierarchy
         Root[/Root Directory (/)] --> bin[/bin]
