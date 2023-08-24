@@ -48,7 +48,7 @@ The /var directory is used to store variable data, such as log files and spool d
 - /var/tmp: Contains temporary files that should persist across reboots
 
 ```mermaid
-graph TD
+   graph TD
     subgraph Filesystem Hierarchy
         Root[/Root Directory (/)] --> bin[/bin]
         Root --> boot[/boot]
