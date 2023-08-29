@@ -67,7 +67,7 @@ C --> M[Infrastructure as Code]
 M --> MA[Terraform]
 M --> MB[CloudFormation]
 
-C --> H[Build Tools]
+C --> H[Culture]
 
 H --> HL[3 Ways]
 H --> HM[CALMS]
