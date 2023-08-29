@@ -7,14 +7,17 @@ This mind map shows the key topics that a person interested in learning DevOps s
 ```mermaid
 graph TD
 A[DevOps]
+
+
 A --> B[Linux]
+
 A --> P[Cloud]
+
 A --> C[Tooling]
+
 A --> O[Observability]
 
 A --> H[Culture]
-
-A--> N[Software Engineering]
 
 C --> H[Culture]
 
@@ -22,10 +25,13 @@ H --> HL[3 Ways]
 H --> HM[CALMS]
 H --> HL[Team Topologies]
 H --> HN[SRE]
+
 H --> HM[Agile]
 
 HM --> HO[LEAN]
 HM --> HP[Scrum]
+
+A--> N[Software Engineering]
 
 N --> NA[APIs]
 N --> NB[Programming]
@@ -34,9 +40,6 @@ N --> ND[Databases]
 N --> NE[Solutions Design]
 N --> NF[UML]
 
-C --> I[Testing Tools]
-
-C --> K[Orchestration]
 
 
 
@@ -71,6 +74,9 @@ C --> J[Containerization]
 J --> JA[Docker]
 J --> JB[Podman]
 
+
+C --> K[Orchestration]
+
 K --> KA[Kubernetes]
 K --> KB[Docker Swarm]
 
@@ -85,7 +91,7 @@ C --> M[Infrastructure as Code]
 M --> MA[Terraform]
 M --> MB[CloudFormation]
 
-
+C --> I[Testing Tools]
 
 O --> OA[Monitoring]
 O --> OB[Logs]
