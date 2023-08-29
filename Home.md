@@ -15,9 +15,9 @@ A --> H[Culture]
 A--> N[Software Engineering]
 
 
-B --> D[Networking]
-B --> E[Kubernetes]
-B --> F[Filesystems]
+
+
+
 
 C --> G[Source Control]
 C --> H[Build Tools]
@@ -27,16 +27,22 @@ C --> K[Orchestration]
 C --> L[Configuration Mgmt.]
 C --> M[Infrastructure as Code]
 
+B --> D[Networking]
+
 D --> N[Network Protocols]
 D --> O[IP Addressing]
 D --> P[DNS]
 D --> Q[Load Balancing]
 D --> R[Network Security]
 
+B --> E[Kubernetes]
+
 E --> S[K8s Architecture]
 E --> T[K8s Deployment]
 E --> U[K8s Resources]
 E --> V[K8s Operators]
+
+B --> F[Filesystems]
 
 F --> W[File System Types]
 F --> X[File Permissions]
