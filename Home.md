@@ -6,6 +6,7 @@ This mind map shows the key topics that a person interested in learning DevOps s
 
 ```mermaid
 graph TD
+
 A[DevOps]
 
 A --> H[Culture]
@@ -49,13 +50,15 @@ F --> W[File System Types]
 F --> X[File Permissions]
 F --> Y[Filesystem Security]
 
-C --> J[Containerization]
+C --> CA[Containers]
+
+CA --> J[Containerization]
 
 J --> JA[Docker]
 J --> JB[Podman]
 
 
-C --> K[Container Orchestration]
+CA --> K[Container Orchestration]
 
 K --> KA[Kubernetes]
 
