@@ -8,9 +8,13 @@ This mind map shows the key topics that a person interested in learning DevOps s
 graph TD
 A[DevOps]
 A --> B[Linux]
+A --> P[Cloud]
 A --> C[Tooling]
+A --> O[Observability]
 A --> H[Culture]
 A--> N[Software Engineering]
+
+
 B --> D[Networking]
 B --> E[Kubernetes]
 B --> F[Filesystems]
@@ -59,6 +63,7 @@ H --> HM[CALMS]
 H --> HL[Team Topologies]
 H --> HN[SRE]
 H --> HM[Agile]
+
 HM --> HO[LEAN]
 HM --> HP[Scrum]
 
@@ -68,17 +73,19 @@ N --> NC[Scripting]
 N --> ND[Databases]
 N --> NE[Solutions Design]
 N --> NF[UML]
-A[DevOps] --> O[Observability]
+
 O --> OA[Monitoring]
 O --> OB[Logs]
 O --> OC[Metrics]
 O --> OD[Tracing]
-A[DevOps] --> P[Cloud]
+
 P --> PA[Cloud Native]
 PA --> PAA[CNCF]
 PA --> PAB[12 Factors Apps]
 PA --> PAC[Cloud Native Applications]
+
 P --> PB[AWS]
+
 PB --> PBA[IAM]
 PB --> PBC[Networking]
 PB --> PBD[Lambdas]
@@ -86,6 +93,7 @@ PB --> PBE[EC2]
 PB --> PBF[S3]
 PB --> PBG[EKS]
 P --> PC[GCP]
+
 PC --> PCA[IAM]
 PC --> PCB[VPC]
 PC --> PCC[GKE S2]
@@ -95,10 +103,13 @@ PC --> PCF[Cloud Spanner]
 PC --> PCG[Cloud SQL]
 PC --> PCH[Pub/Sub S2]
 P --> PD[Azure]
+
 PD --> PDA[VNETs]
 PD --> PDB[Blobs storage]
 PD --> PDC[Azure DevOps]
+
 P --> PF[Openstack]
+
 PF --> PFA[Networks]
 PF --> PFB[KVM]
 PF --> PFC[Bridges]
