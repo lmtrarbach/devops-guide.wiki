@@ -11,21 +11,16 @@ A --> B[Linux]
 A --> P[Cloud]
 A --> C[Tooling]
 A --> O[Observability]
+
 A --> H[Culture]
+
 A--> N[Software Engineering]
 
-
-
-
-
-
-C --> G[Source Control]
-C --> H[Build Tools]
 C --> I[Testing Tools]
-C --> J[Containerization]
+
 C --> K[Orchestration]
-C --> L[Configuration Mgmt.]
-C --> M[Infrastructure as Code]
+
+
 
 B --> D[Networking]
 
@@ -48,8 +43,12 @@ F --> W[File System Types]
 F --> X[File Permissions]
 F --> Y[Filesystem Security]
 
+C --> G[Source Control]
+
 G --> GA[Git]
 G --> GB[SVN]
+
+C --> J[Containerization]
 
 J --> JA[Docker]
 J --> JB[Podman]
@@ -57,12 +56,18 @@ J --> JB[Podman]
 K --> KA[Kubernetes]
 K --> KB[Docker Swarm]
 
+C --> L[Configuration Mgmt]
+
 L --> LA[Ansible]
 L --> LB[Chef]
 L --> LC[Puppet]
 
+C --> M[Infrastructure as Code]
+
 M --> MA[Terraform]
 M --> MB[CloudFormation]
+
+C --> H[Build Tools]
 
 H --> HL[3 Ways]
 H --> HM[CALMS]
