@@ -16,6 +16,24 @@ A --> H[Culture]
 
 A--> N[Software Engineering]
 
+C --> H[Culture]
+
+H --> HL[3 Ways]
+H --> HM[CALMS]
+H --> HL[Team Topologies]
+H --> HN[SRE]
+H --> HM[Agile]
+
+HM --> HO[LEAN]
+HM --> HP[Scrum]
+
+N --> NA[APIs]
+N --> NB[Programming]
+N --> NC[Scripting]
+N --> ND[Databases]
+N --> NE[Solutions Design]
+N --> NF[UML]
+
 C --> I[Testing Tools]
 
 C --> K[Orchestration]
@@ -67,23 +85,7 @@ C --> M[Infrastructure as Code]
 M --> MA[Terraform]
 M --> MB[CloudFormation]
 
-C --> H[Culture]
 
-H --> HL[3 Ways]
-H --> HM[CALMS]
-H --> HL[Team Topologies]
-H --> HN[SRE]
-H --> HM[Agile]
-
-HM --> HO[LEAN]
-HM --> HP[Scrum]
-
-N --> NA[APIs]
-N --> NB[Programming]
-N --> NC[Scripting]
-N --> ND[Databases]
-N --> NE[Solutions Design]
-N --> NF[UML]
 
 O --> OA[Monitoring]
 O --> OB[Logs]
