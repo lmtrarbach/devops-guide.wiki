@@ -44,7 +44,7 @@ N --> NF[UML]
 B --> D[Networking]
 
 D --> O[IP Addressing]
-D --> P[DNS]
+D --> T[DNS]
 D --> Q[Load Balancing]
 D --> R[Network Security]
 D --> S[Network Protocols]
@@ -111,6 +111,7 @@ PB --> PBD[Lambdas]
 PB --> PBE[EC2]
 PB --> PBF[S3]
 PB --> PBG[EKS]
+
 P --> PC[GCP]
 
 PC --> PCA[IAM]
