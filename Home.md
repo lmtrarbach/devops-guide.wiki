@@ -55,9 +55,6 @@ F --> W[File System Types]
 F --> X[File Permissions]
 F --> Y[Filesystem Security]
 
-B --> KA[Kubernetes]
-
-
 C --> J[Containerization]
 
 J --> JA[Docker]
