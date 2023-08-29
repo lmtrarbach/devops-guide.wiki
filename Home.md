@@ -8,15 +8,6 @@ This mind map shows the key topics that a person interested in learning DevOps s
 graph TD
 A[DevOps]
 
-
-A --> B[Linux]
-
-A --> P[Cloud]
-
-A --> C[Tooling]
-
-A --> O[Observability]
-
 A --> H[Culture]
 
 H --> HL[3 Ways]
@@ -26,8 +17,10 @@ H --> HN[SRE]
 
 H --> HM[Agile]
 
+
 HM --> HO[LEAN]
 HM --> HP[Scrum]
+
 
 A--> N[Software Engineering]
 
@@ -39,6 +32,7 @@ N --> NE[Solutions Design]
 N --> NF[UML]
 
 
+A --> B[Linux]
 
 
 B --> D[Networking]
@@ -72,6 +66,8 @@ KA --> V[K8s Operators]
 
 K --> KB[Docker Swarm]
 
+A --> C[Tooling]
+
 C --> G[Source Control]
 
 G --> GA[Git]
@@ -90,10 +86,14 @@ M --> MB[CloudFormation]
 
 C --> I[Testing Tools]
 
+A --> O[Observability]
+
 O --> OA[Monitoring]
 O --> OB[Logs]
 O --> OC[Metrics]
 O --> OD[Tracing]
+
+A --> P[Cloud]
 
 P --> PA[Cloud Native]
 PA --> PAA[CNCF]
@@ -119,6 +119,7 @@ PC --> PCE[Cloud Run/ App Engine]
 PC --> PCF[Cloud Spanner]
 PC --> PCG[Cloud SQL]
 PC --> PCH[Pub/Sub S2]
+
 P --> PD[Azure]
 
 PD --> PDA[VNETs]
