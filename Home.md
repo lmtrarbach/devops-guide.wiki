@@ -43,13 +43,11 @@ N --> NF[UML]
 
 B --> D[Networking]
 
-D --> N[Network Protocols]
 D --> O[IP Addressing]
 D --> P[DNS]
 D --> Q[Load Balancing]
 D --> R[Network Security]
-
-
+D --> S[Network Protocols]
 
 B --> F[Filesystems]
 
