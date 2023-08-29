@@ -19,8 +19,6 @@ A --> O[Observability]
 
 A --> H[Culture]
 
-C --> H[Culture]
-
 H --> HL[3 Ways]
 H --> HM[CALMS]
 H --> HL[Team Topologies]
