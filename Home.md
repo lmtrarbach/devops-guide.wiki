@@ -49,12 +49,7 @@ D --> P[DNS]
 D --> Q[Load Balancing]
 D --> R[Network Security]
 
-B --> E[Kubernetes]
 
-E --> S[K8s Architecture]
-E --> T[K8s Deployment]
-E --> U[K8s Resources]
-E --> V[K8s Operators]
 
 B --> F[Filesystems]
 
@@ -62,10 +57,8 @@ F --> W[File System Types]
 F --> X[File Permissions]
 F --> Y[Filesystem Security]
 
-C --> G[Source Control]
+B --> KA[Kubernetes]
 
-G --> GA[Git]
-G --> GB[SVN]
 
 C --> J[Containerization]
 
@@ -73,10 +66,21 @@ J --> JA[Docker]
 J --> JB[Podman]
 
 
-C --> K[Orchestration]
+C --> K[Container Orchestration]
 
 K --> KA[Kubernetes]
+
+KA --> S[K8s Architecture]
+KA --> T[K8s Deployment]
+KA --> U[K8s Resources]
+KA --> V[K8s Operators]
+
 K --> KB[Docker Swarm]
+
+C --> G[Source Control]
+
+G --> GA[Git]
+G --> GB[SVN]
 
 C --> L[Configuration Mgmt]
 
