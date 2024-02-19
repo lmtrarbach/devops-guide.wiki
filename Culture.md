@@ -38,10 +38,16 @@ One is the fast feedback loop, imagining the Toyota system we will think that we
 
 This approach implies that you should always be looking for learning and experimenting.  You should make the experimenting and learning part of the process and embrace them.  Also, this philosophy embraces failures treating the failures as opportunities to improve the reliability of the systems and process.  You create a culture of blamelessness and the ones introducing the failures are respected and listened to instead of punished.  This builds the mastery of the team skills and the product that your team is delivering. 
 
+## So... The tolling is not important?
 
+On the opposite, the tooling makes all the difference, thanks to the tooling wen can improve our process and make it visible and easy to everyone to understand.  Any DevOps tool can make a miracle on any organization once you start on that you accelerate everything and make easy for everyone. It is impressive how impactful CI/CD, Infra as code, configuration management and observability tools are. But if we understand what are ore goals we can make something more impressive. 
 
- 
+## What is the next to know about culture?
 
+![Calms]
+![Lean]
+![Kanban]
+![Scrum]  
 
 
 
