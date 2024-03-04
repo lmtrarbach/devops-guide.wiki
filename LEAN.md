@@ -29,7 +29,7 @@ In practice, it is the chassis of the car that passes from station to station on
 
 ### The military story is back
 
-A long end of WW2 story, good news the war was over, US nuked Japan and thousands of lives were lost. US send General Douglas McArthur to rebuild Japan, more or less a dictator in fact.  He rebuilt and bring some folks to change the Japanese economy. [Read more here] (https://www.latimes.com/archives/la-xpm-1999-oct-25-ss-26184-story.html), this exchange of knowledge and techniques would influence and revolutionize how quality and products are made.  here comes Taiicho Ohno
+A long end of WW2 story, good news the war was over, US nuked Japan and thousands of lives were lost. US send General Douglas McArthur to rebuild Japan, more or less a dictator in fact.  He rebuilt and bring some folks to change the Japanese economy. [Read more here](https://www.latimes.com/archives/la-xpm-1999-oct-25-ss-26184-story.html), this exchange of knowledge and techniques would influence and revolutionize how quality and products are made.  here comes Taiicho Ohno
 
 ### Taiicho Ohno
 
