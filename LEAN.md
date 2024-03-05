@@ -74,3 +74,6 @@ Is a process that never ends always will be something in progress.
 ## There's no end
 
 The general idea is always looking for improvement. So there's no end state of the final of the LEAN initiative.
+
+
+[LEAN principles ->](https://github.com/lmtrarbach/devops-guide/wiki/LEAN-%E2%80%90-LEAN-Principles)
