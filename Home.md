@@ -201,5 +201,6 @@ PF --> PFD[Virtual interfaces]
 ## Getting Started
 
 To get started with DevOps, you should focus on learning the basics of Linux and Lean culture, as well as mastering the key tools and technologies used in the field. The mind map above provides a useful overview of the different areas to focus on, and the subtopics that fall under each area.
+[Start here](https://github.com/lmtrarbach/devops-guide/wiki/Culture)
 
-Once you've mastered the basics, you can start exploring more advanced topics like cloud native development, advanced Kubernetes features, and more. Good luck on your DevOps journey!
+Once you've mastered the basics, you can start exploring more advanced topics like cloud-native development, advanced Kubernetes features, and more. Good luck on your DevOps journey!
