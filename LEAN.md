@@ -1,6 +1,6 @@
 #  LEAN 
 
-##  Basics: Long short story of LEAN
+#  Basics: Long short story of LEAN
 
 I will start this page with a simple question: What made Napoleon Bonapart so successful on his conquests?
 Well if you had the chance to study a bit of story you know the answer. Is called the "Manoeuvre warfare". 
@@ -55,3 +55,22 @@ Zero breakdowns: no machine defects are tolerated.
 ##  Supermarket Theory
 Ohno’s claimed that when visiting  America the experience that most influenced his thinking was the supermarket. He was intrigued by the displays of inventory in every aisle, which allowed people to pull the items they required as they were needed. He took the idea of “pulling” inventory back to Japan, adding the Kanban(We will have a section just for Kanban).
 
+# Lean: Fundamentals
+
+## Lean as a system
+ Lean manufacturing is a comprehensive system that must be implemented holistically. This means that lean thinking must be adopted throughout the entire organization, from the top down.
+
+## Culture Change
+ LEAN requires a shift in the company culture. It is the same as the Napoleonic army, you need to provide autonomy on decisions and make them safe for experimentation. So it requires the entire chain of command to adopt this change.
+
+## Lean is always in process
+Is a process that never ends always will be something in progress.
+
+
+## Lean Is About People
+ 
+ Remember the lower ranks of Napoleon taking decisions? LEAN is much more than that. Is empowering people to take decisions and actions. Truesting then and empowering then.
+
+## There's no end
+
+The general idea is always looking for improvement. So there's no end state of the final of the LEAN initiative.
