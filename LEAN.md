@@ -52,3 +52,6 @@ Zero paper: paper consumption is reduced to a minimum,
 Zero defects: no product must be defective,
 Zero breakdowns: no machine defects are tolerated.
 
+##  Supermarket Theory
+Ohno’s claimed that when visiting  America the experience that most influenced his thinking was the supermarket. He was intrigued by the displays of inventory in every aisle, which allowed people to pull the items they required as they were needed. He took the idea of “pulling” inventory back to Japan, adding the Kanban(We will have a section just for Kanban).
+
