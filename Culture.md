@@ -44,10 +44,10 @@ On the opposite, the tooling makes all the difference, thanks to the tooling wen
 
 ## What is the next to know about culture?
 
-[Calms](https://github.com/lmtrarbach/devops-guide/wiki/CALMS)
-[Lean](https://github.com/lmtrarbach/devops-guide/wiki/LEAN)
-![Kanban]
-![Scrum]  
+- [Calms](https://github.com/lmtrarbach/devops-guide/wiki/CALMS)
+- [Lean](https://github.com/lmtrarbach/devops-guide/wiki/LEAN)
+- [Kanban]
+- [Scrum]  
 
 
 
